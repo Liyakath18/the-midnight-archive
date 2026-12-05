@@ -1,0 +1,591 @@
+/* THE MIDNIGHT ARCHIVE - FOREST LIBRARY THEME */
+ 
+:root {
+    --paper: #E9E8D8;
+    --paper-light: #F4F2E9;
+    --sage: #C9D1B9;
+    --forest: #304A38;
+    --forest-dark: #24392C;
+    --ink: #29382D;
+    --muted: #697565;
+    --brass: #A58D58;
+    --line: #C5C8B5;
+}
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+}
+ 
+button {
+    font: inherit;
+}
+ 
+.topbar {
+    min-height: 76px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+    background: var(--paper-light);
+}
+ 
+.brand {
+    color: var(--forest);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2.5px;
+    font-weight: bold;
+}
+ 
+.edition {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+ 
+.nav-button {
+    border: 1px solid var(--forest);
+    background: transparent;
+    color: var(--forest);
+    padding: 10px 19px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+ 
+.nav-button:hover {
+    background: var(--forest);
+    color: var(--paper-light);
+}
+ 
+/* WELCOME */
+ 
+.hero {
+    min-height: 570px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #F4F2E9 0%, var(--paper) 72%);
+}
+ 
+.eyebrow {
+    color: var(--brass);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+ 
+.hero h1 {
+    color: var(--forest);
+    font-size: clamp(48px, 8vw, 82px);
+    font-weight: normal;
+    line-height: 1.1;
+}
+ 
+.hero h1 em {
+    color: #71836A;
+    font-weight: normal;
+}
+ 
+.hero-copy {
+    max-width: 570px;
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+}
+ 
+.quote {
+    color: var(--forest);
+    font-style: italic;
+    margin-top: 34px;
+    font-size: 17px;
+}
+ 
+.quote-author {
+    color: var(--muted);
+    margin-top: 10px;
+    font-size: 12px;
+}
+ 
+.text-link {
+    margin-top: 42px;
+    color: var(--forest);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border-bottom: 1px solid var(--brass);
+    padding-bottom: 8px;
+}
+ 
+.text-link:hover {
+    color: var(--brass);
+}
+ 
+/* GENRES */
+ 
+.section-wrap {
+    padding: 85px 8%;
+}
+ 
+.genres {
+    background: var(--paper-light);
+}
+ 
+.section-intro {
+    text-align: center;
+    margin-bottom: 48px;
+}
+ 
+.section-intro h2,
+.coming-soon h2 {
+    color: var(--forest);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: normal;
+    margin-bottom: 14px;
+}
+ 
+.section-intro > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+ 
+.genre-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+ 
+.genre-card {
+    min-height: 190px;
+    padding: 24px;
+    text-align: left;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    color: var(--forest);
+    cursor: pointer;
+    transition: 0.25s;
+}
+ 
+.genre-card span {
+    color: var(--brass);
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+ 
+.genre-card h3 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-top: 34px;
+}
+ 
+.genre-card p {
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+ 
+.genre-card:hover {
+    background: var(--sage);
+    border-color: var(--brass);
+    transform: translateY(-4px);
+}
+ 
+/* INNER PAGES */
+ 
+.inner-page {
+    min-height: 70vh;
+}
+ 
+.page-heading {
+    text-align: center;
+    padding: 75px 20px 60px;
+    background: var(--sage);
+    border-bottom: 1px solid var(--line);
+}
+ 
+.page-heading h1 {
+    color: var(--forest);
+    font-size: clamp(40px, 6vw, 62px);
+    font-weight: normal;
+}
+ 
+.page-heading > p:last-child {
+    color: var(--muted);
+    margin-top: 13px;
+}
+ 
+.section-label {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 15px;
+    margin-bottom: 28px;
+}
+ 
+/* BOOK CARDS */
+ 
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px 18px;
+}
+ 
+.book-card {
+    border: 1px solid var(--line);
+    background: var(--paper-light);
+    padding: 12px;
+    text-align: left;
+    cursor: pointer;
+    color: var(--ink);
+    transition: 0.25s;
+}
+ 
+.book-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--brass);
+    box-shadow: 0 8px 20px rgba(48, 74, 56, 0.10);
+}
+ 
+.book-cover {
+    height: 205px;
+    padding: 17px 13px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: var(--paper-light);
+    background: var(--forest);
+    border: 5px double rgba(233, 232, 216, 0.5);
+}
+ 
+.book-cover span {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: var(--sage);
+}
+ 
+.book-cover h3 {
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: normal;
+}
+ 
+.book-cover p {
+    color: #D6CDAA;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+ 
+.book-card:nth-child(3n + 2) .book-cover {
+    background: #65765B;
+}
+ 
+.book-card:nth-child(3n) .book-cover {
+    background: #586C68;
+}
+ 
+.book-info {
+    padding: 13px 3px 5px;
+}
+ 
+.book-info h3 {
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: normal;
+}
+ 
+.book-info p {
+    color: var(--muted);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    margin-top: 7px;
+}
+ 
+/* COMING SOON */
+ 
+.coming-soon {
+    text-align: center;
+    padding: 85px 15px 35px;
+}
+ 
+.coming-soon h2 {
+    font-size: 29px;
+}
+ 
+.coming-soon p {
+    color: var(--muted);
+    margin-top: 12px;
+}
+ 
+.dots {
+    color: var(--brass);
+    font-size: 22px;
+    margin-top: 18px;
+}
+ 
+/* BOOK DETAILS - FLOATING DIALOGUE BOX */
+ 
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: transparent;
+}
+ 
+.modal[hidden] {
+    display: none;
+}
+ 
+.modal-box {
+    position: relative;
+    width: min(980px, 100%);
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    padding: 50px;
+    background: var(--paper-light);
+    border: 1px solid var(--line);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+ 
+.modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--forest);
+    background: transparent;
+    color: var(--forest);
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+ 
+.modal-close:hover {
+    background: var(--forest);
+    color: var(--paper-light);
+}
+ 
+.detail-layout {
+    display: grid;
+    grid-template-columns: minmax(200px, 260px) 1fr;
+    gap: 45px;
+    align-items: start;
+}
+ 
+.detail-cover {
+    min-height: 380px;
+    padding: 30px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: var(--paper-light);
+    background: var(--forest);
+    border: 9px double #A9B39B;
+    box-shadow: 8px 10px 0 rgba(48, 74, 56, 0.12);
+}
+ 
+.detail-cover span {
+    font-family: Arial, sans-serif;
+    color: var(--sage);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+ 
+.detail-cover h2 {
+    font-size: 27px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+ 
+.detail-cover p {
+    color: #D6CDAA;
+    font-size: 12px;
+}
+ 
+.detail-content h1 {
+    color: var(--forest);
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.1;
+    font-weight: normal;
+}
+ 
+.detail-author {
+    color: var(--muted);
+    margin-top: 12px;
+    font-style: italic;
+}
+ 
+.detail-rule {
+    width: 65px;
+    height: 2px;
+    background: var(--brass);
+    margin: 24px 0;
+}
+ 
+.detail-content h2 {
+    color: var(--forest);
+    font-size: 21px;
+    font-weight: normal;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+ 
+.detail-content > p:not(.eyebrow):not(.detail-author) {
+    color: #596557;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+}
+ 
+.reader-note {
+    margin-top: 30px;
+    padding: 22px;
+    background: var(--sage);
+    border-left: 3px solid var(--brass);
+}
+ 
+.reader-note span {
+    color: var(--forest);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+ 
+.reader-note p {
+    color: var(--forest);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+ 
+/* FOOTER */
+ 
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 28px 8%;
+    background: var(--forest);
+    color: var(--paper);
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+ 
+/* RESPONSIVE DESIGN */
+ 
+@media (max-width: 950px) {
+    .genre-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+ 
+    .books-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+ 
+    .detail-layout {
+        gap: 35px;
+    }
+}
+ 
+@media (max-width: 650px) {
+    .topbar {
+        padding: 17px 5%;
+        flex-wrap: wrap;
+    }
+ 
+    .edition {
+        display: none;
+    }
+ 
+    .hero {
+        min-height: 520px;
+        padding: 75px 22px;
+    }
+ 
+    .section-wrap {
+        padding: 65px 6%;
+    }
+ 
+    .genre-grid {
+        grid-template-columns: 1fr;
+    }
+ 
+    .books-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+ 
+    .book-cover {
+        height: 175px;
+    }
+ 
+    .book-cover h3 {
+        font-size: 15px;
+    }
+ 
+    .modal {
+        padding: 12px;
+    }
+ 
+    .modal-box {
+        max-height: calc(100vh - 24px);
+        padding: 56px 22px 28px;
+    }
+ 
+    .detail-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+ 
+    .detail-cover {
+        width: min(100%, 240px);
+        min-height: 320px;
+        margin: 0 auto;
+    }
+ 
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+ 
