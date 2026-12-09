@@ -11,3 +11,16 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 
 ![The Midnight Archive Homepage](screenshots/preview.png)
 ![The Midnight Archive Homepage](screenshots/preview-2.png)
+
+
+## Technology Stack
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Cloud & Hosting**
+- Amazon S3 – Private storage for website files.
+- Amazon CloudFront – Content delivery network (CDN).
+- Origin Access Control (OAC) – Secure access between CloudFront and the private S3 bucket.
