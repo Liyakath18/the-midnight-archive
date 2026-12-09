@@ -10,3 +10,12 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on intr
 ## Website Preview
 
 ![The Midnight Archive Homepage](screenshots/preview.png)
+
+
+## Features
+
+- Browse books across different genres.
+- Discover beginner-friendly book recommendations.
+- View individual book details, including title, author, and book contents.
+- Explore what each book offers before deciding to read it.
+- Navigate easily between genres and the homepage.
