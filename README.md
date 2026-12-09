@@ -2,9 +2,6 @@
 
 ## Project Overview
 
-The Midnight Archive is a static book-discovery website designed to make exploring books across different genres simple and accessible.
+The Midnight Archive is a book-discovery website where readers can explore different genres, discover books, and find their next read.
 
-Visitors can browse various genres, discover beginner-friendly books, and explore details about individual titles through a simple and user-friendly interface.
-
-This project was built using **HTML, CSS, and JavaScript**, with a focus on gaining practical experience in AWS cloud deployment. The website was hosted using **Amazon S3 and Amazon CloudFront**, with **Origin Access Control (OAC)** configured to securely deliver content from a private S3 bucket.
-
+Built with HTML, CSS, and JavaScript, the project also served as a hands-on introduction to AWS, using Amazon S3 and CloudFront for secure content delivery.
