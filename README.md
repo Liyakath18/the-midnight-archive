@@ -13,7 +13,7 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 ![The Midnight Archive Homepage](screenshots/preview-2.png)
 
 
-## Tools and services used
+## Tools and Services Used
 
 **Frontend**
 - HTML
