@@ -5,3 +5,12 @@
 The Midnight Archive is a book-discovery website where readers can explore different genres, discover books, and find their next read.
 
 Built with HTML, CSS, and JavaScript, the project also served as a hands-on introduction to AWS, using Amazon S3 and CloudFront for secure content delivery.
+
+
+
+
+
+
+
+
+**Website Preview**
