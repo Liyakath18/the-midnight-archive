@@ -8,3 +8,4 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on intr
 
 
 **Website Preview**
+![Uploading image.png…]()
