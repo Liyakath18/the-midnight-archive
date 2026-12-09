@@ -10,4 +10,4 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 ## Website Preview
 
 ![The Midnight Archive Homepage](screenshots/preview.png)
-![The Midnight Archive Homepage](screenshots/preview-2.png)
+
