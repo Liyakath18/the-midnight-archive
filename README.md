@@ -40,9 +40,10 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 ### 1. Website Development and Local Testing
 - Developed the website using HTML, CSS, and JavaScript in Visual Studio Code.
-- Organized the project files, including HTML pages, stylesheets, scripts, and image assets.
 - Used the VS Code Live Server extension to preview and test the website locally.
 - Verified the website's layout, navigation, and functionality before preparing it for AWS deployment.
+
+- ![The Midnight Archive Homepage](screenshots/.png)
 
 ### 2. Create an Amazon S3 Bucket
 - Opened the Amazon S3 console through the AWS Management Console.
