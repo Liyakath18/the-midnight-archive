@@ -43,7 +43,7 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 - Used the VS Code Live Server extension to preview and test the website locally.
 - Verified the website's layout, navigation, and functionality before preparing it for AWS deployment.
 
-- ![The Midnight Archive Homepage](screenshots/.png)
+- ![The Midnight Archive Homepage](screenshots/vscode.png)
 
 ### 2. Create an Amazon S3 Bucket
 - Opened the Amazon S3 console through the AWS Management Console.
