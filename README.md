@@ -43,16 +43,13 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 ![The Midnight Archive Homepage](screenshots/vscode.png)
 
-### 2. Create an Amazon S3 Bucket
-- Opened the Amazon S3 console through the AWS Management Console. Created a new S3 bucket named 'the-midnight-archive'. Kept Block Public Access enabled to prevent direct public access to the bucket.
+### 2. Create an Amazon S3 Bucket and Upload Website Files
+- Opened the Amazon S3 console through the AWS Management Console. Created a new S3 bucket named 'the-midnight-archive'. Uploaded the website files, including HTML, CSS, JavaScript, and image assets, to the S3 bucket.
 
- ![The Midnight Archive Homepage](screenshots/.png)
+ ![The Midnight Archive Homepage](screenshots/s3-bucket.png)
 
-### 3. Upload Website Files and Enable Static Website Hosting
-- Uploaded the website files, including HTML, CSS, JavaScript, and image assets, to the S3 bucket.
-- Enabled static website hosting in the S3 bucket.
-- Configured 'index.html' as the index document.
-- Initially tested the website using the S3 website endpoint.
+### 3. Enable Static Website Hosting
+- Enabled static website hosting in the S3 bucket. Kept Block Public Access enabled to prevent direct public access to the bucket.
 
 ### 4. Create an Amazon CloudFront Distribution
 - Opened the Amazon CloudFront console and created a new distribution.
