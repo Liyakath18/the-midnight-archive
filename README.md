@@ -39,16 +39,14 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 The website was developed locally and then deployed using Amazon S3 and Amazon CloudFront, with Origin Access Control (OAC) configured to establish secure access between the two services.
 
 ### 1. Website Development and Local Testing
-- Developed the website using HTML, CSS, and JavaScript in Visual Studio Code.
-- Used the VS Code Live Server extension to preview and test the website locally.
-- Verified the website's layout, navigation, and functionality before preparing it for AWS deployment.
+- Developed the website using HTML, CSS, and JavaScript in Visual Studio Code. Used the VS Code Live Server extension to preview and test the website locally. Verified the website's layout, navigation, and functionality before preparing it for AWS deployment.
 
-- ![The Midnight Archive Homepage](screenshots/vscode.png)
+![The Midnight Archive Homepage](screenshots/vscode.png)
 
 ### 2. Create an Amazon S3 Bucket
-- Opened the Amazon S3 console through the AWS Management Console.
-- Created a new S3 bucket named 'the-midnight-archive' in the **Asia Pacific (Mumbai) – ap-south-1** region.
-- Kept Block Public Access enabled to prevent direct public access to the bucket.
+- Opened the Amazon S3 console through the AWS Management Console. Created a new S3 bucket named 'the-midnight-archive'. Kept Block Public Access enabled to prevent direct public access to the bucket.
+
+ ![The Midnight Archive Homepage](screenshots/.png)
 
 ### 3. Upload Website Files and Enable Static Website Hosting
 - Uploaded the website files, including HTML, CSS, JavaScript, and image assets, to the S3 bucket.
