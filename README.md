@@ -66,9 +66,11 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 [[Watch Website Demo]](midnight-archive-demo-pc.mp4)
 
 ### 7. AWS Resource Cleanup
-- Disabled and deleted the CloudFront distribution after successfully testing the deployment.
-- Deleted the Origin Access Control configuration once it was no longer attached to a distribution.
-- Deleted all objects stored in the S3 bucket.
-- Deleted the S3 bucket to avoid unnecessary ongoing AWS charges.
+As a beginner, understanding how to clean up AWS resources after completing a project is just as important as setting them up. To avoid unnecessary ongoing charges, I:
+
+- Disabled and deleted the CloudFront distribution after successfully testing the website.
+- Deleted the Origin Access Control (OAC) configuration once it was no longer associated with a distribution.
+- Removed all objects stored in the S3 bucket.
+- Deleted the S3 bucket to ensure no unnecessary storage or service charges would continue to accrue.
 
 **Note:** All AWS resources created for this project were removed after testing to prevent unwanted costs.
