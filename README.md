@@ -63,7 +63,7 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 ### Website Demo
 
-[![Watch Website Demo](screenshots/preview.png)](midnight-archive-demo-pc.mp4)
+[[Watch Website Demo]](midnight-archive-demo-pc.mp4)
 
 ### 7. AWS Resource Cleanup
 - Disabled and deleted the CloudFront distribution after successfully testing the deployment.
