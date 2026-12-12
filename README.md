@@ -67,6 +67,8 @@ A short walkthrough showcasing the website's layout, navigation, and functionali
 
 [▶ Watch The Midnight Archive Demo PC](midnight-archive-demo-pc.mp4)
 
+[▶ Watch The Midnight Archive Demo mobile](midnight-archive-demo-mobile.mp4)
+
 ### 7. AWS Resource Cleanup
 As a beginner, understanding how to clean up AWS resources after completing a project is just as important as setting them up. To avoid unnecessary ongoing charges, I:
 
