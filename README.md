@@ -16,10 +16,10 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 - Ensure all AWS resources are deleted once the project is completed to avoid unnecessary charges. 
 - Gain hands-on experience with cloud deployment, access management, and troubleshooting.
 
-## Website Preview
 
-![The Midnight Archive Homepage](screenshots/preview.png)
+## Architecture Diagram
 
+![The Midnight Archive Homepage](screenshots/AWS-architecture.png)
 
 ## Tools & Services used
 
@@ -33,9 +33,9 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 - Amazon CloudFront – Content delivery network (CDN).
 - Origin Access Control (OAC) – Secure access between CloudFront and the private S3 bucket.
 
-## Architecture Diagram
+## Website Preview
 
-![The Midnight Archive Homepage](screenshots/AWS-architecture.png)
+![The Midnight Archive Homepage](screenshots/preview.png)
 
 ## Deployment Journey
 
