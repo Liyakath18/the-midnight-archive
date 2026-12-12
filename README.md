@@ -33,6 +33,9 @@ Built with HTML, CSS, and JavaScript, the project also served as a hands-on expe
 - Amazon CloudFront – Content delivery network (CDN).
 - Origin Access Control (OAC) – Secure access between CloudFront and the private S3 bucket.
 
+## Architecture Diagram
+
+![The Midnight Archive Homepage](screenshots/AWS-architecture.png)
 
 ## Deployment Journey
 
@@ -58,8 +61,26 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 ![The Midnight Archive Homepage](screenshots/cdn-distribution.png)
 
 
-### 5. Test the Website
+### 5. Testing the Website
 - Accessed the website using the CloudFront distribution URL. Verified that the website loaded successfully over HTTPS. Checked that the website content could be delivered through CloudFront while the S3 bucket remained private.
+
+### Home page
+- The homepage introduces **The Midnight Archive**, featuring a welcome section and a brief introduction to the world of books.
+
+![The Midnight Archive Homepage](screenshots/preview.png)
+
+- Scrolling down reveals the available book genres, allowing visitors to browse and select a category based on their interests.
+
+![Explore Book Genres](screenshots/preview-3.png)
+
+- Selecting a genre takes visitors to a dedicated page showcasing books belonging to that category, making it easier to discover new reads.
+
+![Genre Collection](screenshots/preview-4.png)
+
+- Selecting a book opens its dedicated details page, providing information such as the book title, author, contents and what readers can expect from it.
+
+![Book Details](screenshots/preview-last.png)
+<br>
 
 ### Website Demo
 
@@ -69,7 +90,7 @@ A short walkthrough showcasing the website's layout, navigation, and functionali
 
 [▶ Watch The Midnight Archive Demo mobile](screenshots/midnight-archive-demo-mobile.mp4)
 
-### 7. AWS Resource Cleanup
+### 6. AWS Resource Cleanup
 As a beginner, understanding how to clean up AWS resources after completing a project is just as important as setting them up. To avoid unnecessary ongoing charges, I:
 
 - Disabled and deleted the CloudFront distribution after successfully testing the website.
@@ -78,3 +99,17 @@ As a beginner, understanding how to clean up AWS resources after completing a pr
 - Deleted the S3 bucket to ensure no unnecessary storage or service charges would continue to accrue.
 
 **Note:** All AWS resources created for this project were removed after testing to prevent unwanted costs.
+
+## Key Learnings
+
+- Gained hands-on experience with Amazon S3 for static website asset storage.
+- Learned to configure Amazon CloudFront for CDN-based content delivery.
+- Understood Origin Access Control (OAC) and secure communication between CloudFront and private S3 buckets.
+- Learned how bucket policies control access to AWS resources.
+- Gained practical understanding of HTTPS delivery, caching and cloud infrastructure architecture.
+
+## Project Outcome
+
+Successfully designed and deployed **The Midnight Archive**, a static book discovery website hosted using AWS services.
+
+The project demonstrates practical implementation of secure static website hosting using Amazon S3, Amazon CloudFront and Origin Access Control (OAC), with HTTPS content delivery and private origin storage.
