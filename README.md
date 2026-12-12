@@ -63,7 +63,9 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 ### Website Demo
 
-[[Watch Website Demo]](midnight-archive-demo-pc.mp4)
+A short walkthrough showcasing the website's layout, navigation, and functionality.
+
+[▶ Watch The Midnight Archive Demo PC](midnight-archive-demo-pc.mp4)
 
 ### 7. AWS Resource Cleanup
 As a beginner, understanding how to clean up AWS resources after completing a project is just as important as setting them up. To avoid unnecessary ongoing charges, I:
