@@ -65,7 +65,7 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 A short walkthrough showcasing the website's layout, navigation, and functionality.
 
-[▶ Watch The Midnight Archive Demo PC](midnight-archive-demo-pc.mp4)
+[Watch The Midnight Archive Demo](midnight-archive-demo-pc.mp4)
 
 [▶ Watch The Midnight Archive Demo mobile](midnight-archive-demo-mobile.mp4)
 
