@@ -60,7 +60,7 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 ### 5. Test the Website
 - Accessed the website using the CloudFront distribution URL. Verified that the website loaded successfully over HTTPS. Checked that the website content could be delivered through CloudFront while the S3 bucket remained private.
-![The Midnight Archive Homepage](screenshots/)
+![The Midnight Archive Homepage](screenshots/midnight-archive-demo-pc.mp4)
 
 ### 7. AWS Resource Cleanup
 - Disabled and deleted the CloudFront distribution after successfully testing the deployment.
