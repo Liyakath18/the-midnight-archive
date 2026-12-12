@@ -50,21 +50,17 @@ The website was developed locally and then deployed using Amazon S3 and Amazon C
 
 ### 3. Enable Static Website Hosting
 - Enabled static website hosting in the S3 bucket. Kept Block Public Access enabled to prevent direct public access to the bucket.
+![The Midnight Archive Homepage](screenshots/s3-static-website-hosting.png)
 
-### 4. Create an Amazon CloudFront Distribution
-- Opened the Amazon CloudFront console and created a new distribution.
-- Selected the S3 bucket as the origin for the distribution.
-- Configured CloudFront to use the S3 bucket's REST endpoint as its origin.
 
-### 5. Configure Origin Access Control (OAC)
-- Enabled CloudFront access to the private S3 origin using Origin Access Control.
-- Configured OAC to sign requests sent from CloudFront to S3.
-- Ensured that the S3 bucket policy allowed access from the CloudFront distribution without making the bucket publicly accessible.
+### 4. Set Up Amazon CloudFront and Secure S3 Access using OAC
+- Created an Amazon CloudFront distribution to deliver the website content. Selected the S3 bucket as the source from which CloudFront would retrieve the website files. Configured Origin Access Control (OAC) to allow CloudFront to securely access the private S3 bucket. 
+![The Midnight Archive Homepage](screenshots/cdn-distribution.png)
 
-### 6. Test the Website
-- Accessed the website using the CloudFront distribution URL.
-- Verified that the website loaded successfully over HTTPS.
-- Checked that the website content could be delivered through CloudFront while the S3 bucket remained private.
+
+### 5. Test the Website
+- Accessed the website using the CloudFront distribution URL. Verified that the website loaded successfully over HTTPS. Checked that the website content could be delivered through CloudFront while the S3 bucket remained private.
+![The Midnight Archive Homepage](screenshots/)
 
 ### 7. AWS Resource Cleanup
 - Disabled and deleted the CloudFront distribution after successfully testing the deployment.
